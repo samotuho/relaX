@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RelaX — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">RelaX</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+    </div>
+  </div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">RelaX<span class="dot">.</span></div>
+    <div class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-menu" id="navMenu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#work" class="mobile-link">Work</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal-up">Creative Developer</div>
+      <h1 class="hero-title">
+        <span class="hero-word" data-text="Rela">Rela</span><span class="hero-word accent" data-text="X">X</span>
+      </h1>
+      <p class="hero-sub reveal-up delay-3">Crafting digital experiences that push boundaries — where design meets code, and ideas become unforgettable.</p>
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#work" class="btn-primary">See My Work <span class="btn-arrow">→</span></a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-marquee">
+      <div class="marquee-track">
+        <span>Design</span><span class="sep">✦</span>
+        <span>Development</span><span class="sep">✦</span>
+        <span>Animation</span><span class="sep">✦</span>
+        <span>Branding</span><span class="sep">✦</span>
+        <span>UX/UI</span><span class="sep">✦</span>
+        <span>Motion</span><span class="sep">✦</span>
+        <span>Design</span><span class="sep">✦</span>
+        <span>Development</span><span class="sep">✦</span>
+        <span>Animation</span><span class="sep">✦</span>
+        <span>Branding</span><span class="sep">✦</span>
+        <span>UX/UI</span><span class="sep">✦</span>
+        <span>Motion</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label reveal-up">— Who I Am</div>
+          <h2 class="section-title reveal-up delay-1">Passion for<br/><em>crafting</em> the<br/>extraordinary.</h2>
+          <div class="about-image-wrap reveal-up delay-2">
+            <div class="about-image">
+              <div class="image-placeholder">
+                <div class="ip-initials">RX</div>
+                <div class="ip-rings">
+                  <div class="ip-ring"></div>
+                  <div class="ip-ring"></div>
+                  <div class="ip-ring"></div>
+                </div>
+              </div>
+              <div class="image-badge">Available for work</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-text reveal-up delay-2">I'm a creative developer who thrives at the intersection of art and technology. With a deep passion for interaction design, I build experiences that feel alive — responsive, emotional, and precise.</p>
+          <p class="about-text reveal-up delay-3">Every pixel matters. Every transition tells a story. My work is a conversation between the digital and the human.</p>
+          <div class="about-stats reveal-up delay-4">
+            <div class="stat">
+              <div class="stat-num" data-count="5">0</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" data-count="48">0</div>
+              <div class="stat-label">Projects Done</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" data-count="32">0</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">— Selected Work</div>
+        <h2 class="section-title reveal-up delay-1">Projects that<br/><em>matter.</em></h2>
+      </div>
+      <div class="work-grid">
+
+        <div class="work-card reveal-card" data-index="1">
+          <div class="card-inner">
+            <div class="card-num">01</div>
+            <div class="card-visual" style="--c1:#ff6b35;--c2:#f7c59f;">
+              <div class="card-shape"></div>
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">NovaBrand Identity</h3>
+              <p class="card-desc">Full brand system — logo, motion, and digital identity for a tech startup redefining sustainability.</p>
+              <div class="card-tags">
+                <span>Branding</span><span>Motion</span><span>Web</span>
+              </div>
+            </div>
+            <div class="card-arrow">↗</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal-card" data-index="2">
+          <div class="card-inner">
+            <div class="card-num">02</div>
+            <div class="card-visual" style="--c1:#7b2fff;--c2:#00d4ff;">
+              <div class="card-shape"></div>
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">AuraOS Dashboard</h3>
+              <p class="card-desc">Next-gen analytics dashboard with real-time data visualization and cinematic transitions.</p>
+              <div class="card-tags">
+                <span>UI/UX</span><span>React</span><span>D3.js</span>
+              </div>
+            </div>
+            <div class="card-arrow">↗</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal-card" data-index="3">
+          <div class="card-inner">
+            <div class="card-num">03</div>
+            <div class="card-visual" style="--c1:#00e676;--c2:#004d40;">
+              <div class="card-shape"></div>
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">EcoSync App</h3>
+              <p class="card-desc">Mobile-first application tracking carbon footprint with a gamified, engaging experience.</p>
+              <div class="card-tags">
+                <span>Mobile</span><span>Gamification</span><span>GSAP</span>
+              </div>
+            </div>
+            <div class="card-arrow">↗</div>
+          </div>
+        </div>
+
+        <div class="work-card reveal-card" data-index="4">
+          <div class="card-inner">
+            <div class="card-num">04</div>
+            <div class="card-visual" style="--c1:#ff1744;--c2:#880e4f;">
+              <div class="card-shape"></div>
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">PulseStore E-commerce</h3>
+              <p class="card-desc">High-performance e-commerce platform with immersive 3D product previews and seamless checkout.</p>
+              <div class="card-tags">
+                <span>Three.js</span><span>E-commerce</span><span>UX</span>
+              </div>
+            </div>
+            <div class="card-arrow">↗</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">— My Arsenal</div>
+        <h2 class="section-title reveal-up delay-1">Tools &amp;<br/><em>technologies.</em></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item reveal-up" style="--d:0.1s"><div class="skill-icon">⚡</div><span>JavaScript</span></div>
+        <div class="skill-item reveal-up" style="--d:0.2s"><div class="skill-icon">⚛</div><span>React</span></div>
+        <div class="skill-item reveal-up" style="--d:0.3s"><div class="skill-icon">🎨</div><span>CSS / SCSS</span></div>
+        <div class="skill-item reveal-up" style="--d:0.4s"><div class="skill-icon">🌀</div><span>GSAP</span></div>
+        <div class="skill-item reveal-up" style="--d:0.5s"><div class="skill-icon">🔷</div><span>Three.js</span></div>
+        <div class="skill-item reveal-up" style="--d:0.6s"><div class="skill-icon">🖼</div><span>Figma</span></div>
+        <div class="skill-item reveal-up" style="--d:0.7s"><div class="skill-icon">🚀</div><span>Next.js</span></div>
+        <div class="skill-item reveal-up" style="--d:0.8s"><div class="skill-icon">🔥</div><span>Node.js</span></div>
+        <div class="skill-item reveal-up" style="--d:0.9s"><div class="skill-icon">📦</div><span>WebGL</span></div>
+        <div class="skill-item reveal-up" style="--d:1.0s"><div class="skill-icon">🎬</div><span>Motion Design</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="section-label reveal-up">— Let's Connect</div>
+        <h2 class="contact-big reveal-up delay-1">Got a <em>project?</em><br/>Let's make it<br/>unforgettable.</h2>
+        <div class="contact-actions reveal-up delay-2">
+          <a href="mailto:hello@relax.dev" class="btn-primary large">hello@relax.dev <span class="btn-arrow">→</span></a>
+        </div>
+        <div class="contact-socials reveal-up delay-3">
+          <a href="#" class="social-link">Dribbble</a>
+          <a href="#" class="social-link">GitHub</a>
+          <a href="#" class="social-link">LinkedIn</a>
+          <a href="#" class="social-link">Twitter/X</a>
+        </div>
+      </div>
+    </div>
+    <div class="contact-footer">
+      <span>© 2025 RelaX. Crafted with obsession.</span>
+      <span>Built from scratch — no templates.</span>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
